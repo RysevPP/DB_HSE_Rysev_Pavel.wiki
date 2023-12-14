@@ -37,11 +37,11 @@ ____
 
 **idgroup** - ID группы студента. Задаётся вручную.  
 Тип данных: INT.
-FK -> university.student.idgroup. Тип связи: 1 : n. Обновление / удаление: CASCADE / SET NULL.
+FK_student_group -> university.student.idgroup. Тип связи: 1 : n. Обновление / удаление: CASCADE / SET NULL.
 
 **idfaculty** - ID факультета студента. Задаётся вручную.  
 Тип данных: INT.
-FK -> university.facultyt.idfaculty. Тип связи: 1 : n. Обновление / удаление: CASCADE / SET NULL.  
+FK_student_faculty -> university.facultyt.idfaculty. Тип связи: 1 : n. Обновление / удаление: CASCADE / SET NULL.  
 
 **zip** - индекс адреса проживания студента. Задаётся вручную.  
 Тип данных: INT. NN.    
