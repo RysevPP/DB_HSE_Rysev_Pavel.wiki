@@ -24,40 +24,11 @@ ____
 Тип данных: VARCHAR(45). NN, UQ.  
   
 **iddeanfaculty** - ID декана факультета. Задаётся вручную.  
-Тип данных: INT. FK_faculty_teacher -> [university.teacher.idteacher](https://github.com/RysevPP/DB_HSE_Rysev_Pavel/wiki/Таблица-university.teacher). Тип связи: 1 : 1. Обновление / удаление: CASCADE / SET NULL.
+Тип данных: INT.  
+FK_faculty_teacher -> [university.teacher.idteacher](https://github.com/RysevPP/DB_HSE_Rysev_Pavel/wiki/Таблица-university.teacher). Тип связи: 1 : 1. Обновление / удаление: CASCADE / SET NULL.  
 
+**office** - кабинет факультета. Задаётся вручную.  
+Тип данных: INT. NN.  
 
-
-
-
-**birthday** - дата рождения студента. Задаётся вручную.  
-Тип данных: DATE. NN.
-
-**tel** - телефон студента. Задаётся вручную.  
+**tel** - телефон факультета. Задаётся вручную.  
 Тип данных: VARCHAR(20).
-
-**email** - e-mail студента. Задаётся вручную.  
-Тип данных: VARCHAR(45).
-
-**idgroup** - ID группы студента. Задаётся вручную.  
-Тип данных: INT.
-FK_student_group -> university.student.idgroup. Тип связи: 1 : n. Обновление / удаление: CASCADE / SET NULL.
-
-**idfaculty** - ID факультета студента. Задаётся вручную.  
-Тип данных: INT.
-FK_student_faculty -> university.facultyt.idfaculty. Тип связи: 1 : n. Обновление / удаление: CASCADE / SET NULL.  
-
-**zip** - индекс адреса проживания студента. Задаётся вручную.  
-Тип данных: INT. NN.    
-
-**region** - субъект России, в котором проживает студент. Задаётся вручную.  
-Тип данных: VARCHAR(45). NN.  
-
-**district** - район субъекта, в котором проживает студент. Задаётся вручную.  
-Тип данных: VARCHAR(45).  
-
-**city** - населённый пункт (город, село, посёлок и т.д.), в котором проживает студент. Задаётся вручную.  
-Тип данных: VARCHAR(45). NN.  
-
-**street_house** - точный адрес в населённом пункте, по которому проживает студент (в т.ч. улица, дом, корп, квартира). Задаётся вручную.  
-Тип данных: VARCHAR(100). NN.
