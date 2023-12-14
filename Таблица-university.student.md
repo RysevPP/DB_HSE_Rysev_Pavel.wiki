@@ -36,12 +36,12 @@ ____
 Тип данных: VARCHAR(45).
 
 **idgroup** - ID группы студента. Задаётся вручную.  
-Тип данных: INT.
+Тип данных: INT.  
 FK_student_group -> university.student.idgroup. Тип связи: 1 : n. Обновление / удаление: CASCADE / SET NULL.
 
 **idfaculty** - ID факультета студента. Задаётся вручную.  
 Тип данных: INT.
-FK_student_faculty -> university.facultyt.idfaculty. Тип связи: 1 : n. Обновление / удаление: CASCADE / SET NULL.  
+FK_student_faculty -> [university.facultyt.idfaculty](https://github.com/RysevPP/DB_HSE_Rysev_Pavel/wiki/Таблица-university.faculty). Тип связи: 1 : n. Обновление / удаление: CASCADE / SET NULL.  
 
 **zip** - индекс адреса проживания студента. Задаётся вручную.  
 Тип данных: INT. NN.    
