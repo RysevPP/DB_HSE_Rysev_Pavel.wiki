@@ -33,5 +33,5 @@ FK_faculty_teacher -> [university.teacher.idteacher](https://github.com/RysevPP/
 **tel** - телефон факультета. Задаётся вручную.  
 Тип данных: VARCHAR(20).   
 
-**email** - e-mail факультета. Задаётся вручную.
+**email** - e-mail факультета. Задаётся вручную.   
 Тип данных: VARCHAR(45).
