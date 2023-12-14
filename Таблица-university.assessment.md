@@ -24,13 +24,13 @@ ____
 Тип данных: DATE. NN.  
   
 **idstud** - ID номер студента, получившего оценку. Задаётся вручную.  
-Тип данных: INT.
+Тип данных: INT.    
 FK_assessment_student -> [university.student.idstud](https://github.com/RysevPP/DB_HSE_Rysev_Pavel/wiki/Таблица-university.student#таблица-universitystudent). Тип связи: 1 : n. Обновление / удаление: CASCADE / SET NULL.  
   
 **idteacher** - ID номер преподавателя, который вёл предмете и поставил оценку. Задаётся вручную.  
-Тип данных: INT.
+Тип данных: INT.    
 FK_assessment_teacher -> [university.teacher.idteacher](https://github.com/RysevPP/DB_HSE_Rysev_Pavel/wiki/Таблица-university.teacher). Тип связи: 1 : n. Обновление / удаление: CASCADE / SET NULL.  
 
 **idsubject** - ID номер предмета, по которому получена оценка. Задаётся вручную.  
-Тип данных: INT.
+Тип данных: INT.   
 FK_assessment_subject -> university.subject.idsubject. Тип связи: 1 : n. Обновление / удаление: CASCADE / SET NULL.
