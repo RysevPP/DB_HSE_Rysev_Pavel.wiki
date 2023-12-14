@@ -37,7 +37,7 @@ ____
 
 **iddep** - ID кафедры преподавателя. Задаётся вручную.  
 Тип данных: INT.  
-FK_teacher_department -> university.department.iddep. Тип связи: 1 : n. Обновление / удаление: CASCADE / SET NULL.  
+FK_teacher_department -> [university.department.iddep](https://github.com/RysevPP/DB_HSE_Rysev_Pavel/wiki/Таблица-university.department). Тип связи: 1 : n. Обновление / удаление: CASCADE / SET NULL.  
 
 **office** - кабинет в университете, закреплённый за преподавателем. Задаётся вручную.  
 Тип данных: INT.  
