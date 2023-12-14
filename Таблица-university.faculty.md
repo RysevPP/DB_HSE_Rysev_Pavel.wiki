@@ -31,4 +31,7 @@ FK_faculty_teacher -> [university.teacher.idteacher](https://github.com/RysevPP/
 Тип данных: INT. NN.  
 
 **tel** - телефон факультета. Задаётся вручную.  
-Тип данных: VARCHAR(20).
+Тип данных: VARCHAR(20).   
+
+**email** - e-mail факультета. Задаётся вручную.
+Тип данных: VARCHAR(45).
