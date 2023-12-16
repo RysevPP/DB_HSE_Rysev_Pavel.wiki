@@ -1,4 +1,4 @@
-# Таблица "Факультет" - university.faculty  
+# Таблица "Факультеты" - university.faculty  
   
 Сокращения по тексту:
   
