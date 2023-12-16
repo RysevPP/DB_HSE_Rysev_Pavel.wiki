@@ -14,4 +14,5 @@ WHERE subject.name = mathematics
 SELECT subject.name AS subject
 FROM subject
 JOIN teacher ON subject.idteacher = teacher.idteacher
-WHERE teacher.name = 'Иванов И.И' 
+WHERE teacher.name = 'Иванов И.И'    
+**Страница находится в разработке и дополняется...**
