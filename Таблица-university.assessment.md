@@ -36,4 +36,4 @@ FK_assessment_teacher -> [university.teacher.idteacher](https://github.com/Rysev
 
 **idsubject** - ID номер предмета, по которому получена оценка. Задаётся вручную.  
 Тип данных: INT.   
-FK_assessment_subject -> university.subject.idsubject. Тип связи: 1 : n. Обновление / удаление: CASCADE / SET NULL.
+FK_assessment_subject -> [university.subject.idsubject](https://github.com/RysevPP/DB_HSE_Rysev_Pavel/wiki/Таблица-university.subject). Тип связи: 1 : n. Обновление / удаление: CASCADE / SET NULL.
