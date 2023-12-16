@@ -37,7 +37,7 @@ ____
 
 **idgroup** - ID группы студента. Задаётся вручную.  
 Тип данных: INT.  
-FK_student_group -> university.student.idgroup. Тип связи: 1 : n. Обновление / удаление: CASCADE / SET NULL.
+FK_student_group -> [university.student.idgroup](https://github.com/RysevPP/DB_HSE_Rysev_Pavel/wiki/Таблица-university.group). Тип связи: 1 : n. Обновление / удаление: CASCADE / SET NULL.
 
 **idfaculty** - ID факультета студента. Задаётся вручную.  
 Тип данных: INT.   
