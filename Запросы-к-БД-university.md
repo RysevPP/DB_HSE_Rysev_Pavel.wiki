@@ -72,6 +72,10 @@ UPDATE teacher
 SET email = "edu.petrov@hse.edu", tel = "89171111111"   
 WHERE idteacher = 5;   
    
+10. Вставка новой записи об оценке:   
+Запрос:   
+INSERT INTO assessment (assessment, date, idstud, idteacher, idsubject) VALUES (5, "2023-11-12", 2, 3, 1);    
+   
 
 
 
