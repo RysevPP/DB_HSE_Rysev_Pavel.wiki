@@ -11,9 +11,9 @@ WHERE subject.name = mathematics
 2. **Вывести список предметов, которые преподаёт конкретный
 преподаватель**:         
 Запрос:          
-SELECT subject.name AS subject
-FROM subject
-JOIN teacher ON subject.idteacher = teacher.idteacher
+SELECT subject.name AS subject   
+FROM subject   
+JOIN teacher ON subject.idteacher = teacher.idteacher   
 WHERE teacher.name = 'Иванов И.И'    
       
       
