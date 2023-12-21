@@ -38,9 +38,11 @@ SELECT teacher.idteacher, teacher.name, teacher.surname, COUNT(DISTINCT assessme
 FROM teacher   
 JOIN subject ON teacher.idteacher = subject.idteacher   
 JOIN assessment ON subject.idsubject = assessment.idsubject   
-WHERE YEAR(assessment.date) = YEAR(CURDATE())   
+WHERE YEAR(assessment.date) = YEAR(CURDATE() - 1)   
 GROUP BY teacher.idteacher, teacher.name, teacher.surname   
-HAVING count > 3;   
+HAVING count > 3;  
+    
+6.  
 
 
  
