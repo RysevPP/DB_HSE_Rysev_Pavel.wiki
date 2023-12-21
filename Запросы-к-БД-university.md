@@ -32,6 +32,17 @@ JOIN assessment ON subject.idsubject = assessment.idsubject
 GROUP BY teacher.idteacher, teacher.name, teacher.surname   
 ORDER BY grade DESC;   
 
-5.    
+5. **Вывести преподавателей, которые преподавали более 3 предметов за последний год**:    
+Запрос:    
+SELECT teacher.idteacher, teacher.name, teacher.surname, COUNT(DISTINCT assessment.idsubject) AS count   
+FROM teacher   
+JOIN subject ON teacher.idteacher = subject.idteacher   
+JOIN assessment ON subject.idsubject = assessment.idsubject   
+WHERE YEAR(assessment.date) = YEAR(CURDATE())   
+GROUP BY teacher.idteacher, teacher.name, teacher.surname   
+HAVING count > 3;   
+
+
+ 
       
 **Страница находится в разработке и дополняется...**
