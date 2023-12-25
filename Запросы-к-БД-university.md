@@ -6,7 +6,7 @@ SELECT student.name AS student
 FROM student    
 JOIN assessment ON student.idstud = assessment.idstud    
 JOIN subject ON assessment.idsubject = subject.idsubject     
-WHERE subject.name = mathematics;       
+WHERE subject.name = "Математика";       
 
 2. **Вывести список предметов, которые преподаёт конкретный
 преподаватель**:         
